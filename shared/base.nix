@@ -31,6 +31,13 @@
 
   # Configure console keymap
   console.keyMap = "uk";
-
-  users.users.geoclue.extraGroups = [ "networkmanager" ];
+  nix.settings = {
+    auto-optimise-store = true;
+    experimental-features = [
+      "nix-command"
+      "flakes"
+    ];
+    download-buffer-size = 1073741824;
+  };
+  system.stateVersion = "26.05";
 }
