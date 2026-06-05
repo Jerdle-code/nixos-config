@@ -20,14 +20,6 @@
       LC_TIME = "en_GB.UTF-8";
     };
   };
-  # Configure keymap in X11
-  services = {
-    xserver.xkb = {
-      layout = "gb";
-      variant = "";
-    };
-    geoclue2.enable = true;
-  };
 
   # Configure console keymap
   console.keyMap = "uk";
@@ -39,5 +31,8 @@
     ];
     download-buffer-size = 1073741824;
   };
+  services.openssh.enable = true;
+  services.openssh.settings.PermitRootLogin = "yes";
+  networking.firewall.enable = false;
   system.stateVersion = "26.05";
 }
