@@ -25,7 +25,6 @@
             # Import the previous configuration.nix we used,
             # so the old configuration file still takes effect
             hosts/Rakdos/system/default.nix
-            hosts/Rakdos/daniel/programs/default.nix
             home-manager.nixosModules.home-manager
             {
               home-manager = {
@@ -50,7 +49,6 @@
             # Import the previous configuration.nix we used,
             # so the old configuration file still takes effect
             hosts/Golgari/system/default.nix
-            hosts/Golgari/daniel/programs/default.nix
             home-manager.nixosModules.home-manager
             {
               home-manager = {
