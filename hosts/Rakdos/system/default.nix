@@ -9,6 +9,6 @@
     ./hardware.nix
     ./users.nix
     ./packages.nix
-    ../../../shared/desktop.nix
+    ../../../shared/system/desktop.nix
   ];
 }
