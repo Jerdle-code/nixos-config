@@ -4,8 +4,7 @@
 
 {
   imports = [
-    ../../../shared/daniel.nix
-    ../../../shared/desktops/default.nix
+    ../../../shared/home/daniel.nix
     ./packages.nix
     ./config.nix
   ];
