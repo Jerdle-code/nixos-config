@@ -33,6 +33,7 @@
     openssh = {enable = true;
 	settings.PermitRootLogin="yes";
     };
+    desktopManager.plasma6.enable = true;
   };
   fonts.packages =
     with pkgs;
