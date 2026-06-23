@@ -7,7 +7,7 @@
     packages = (
       with lib.packagesFromDirectoryRecursive {
         inherit (pkgs) callPackage;
-        directory = ./. + "/packages";
+        directory = ./../ + "/packages";
       }; [
         crystal-remix-icon-theme
         darkcold-gtk-theme
