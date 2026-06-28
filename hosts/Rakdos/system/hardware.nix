@@ -51,6 +51,11 @@
       fsType = "tmpfs";
       options = [ "size=4G" ];
     };
+    "/mnt/Music" = {
+      device = "10.0.3.2:/mnt/Storage/Music";
+      fsType = "nfs";
+      options = [ "rw" "noatime" "nfsvers=4.2" ];
+    };
   };
 
   swapDevices = [

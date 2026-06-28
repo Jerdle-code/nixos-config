@@ -31,6 +31,8 @@
     ];
     download-buffer-size = 1073741824;
   };
+  services.rpcbind.enable = true;
+  boot.supportedFilesystems = [ "nfs" ];
   services.openssh.enable = true;
   services.openssh.settings.PermitRootLogin = "yes";
   networking.firewall.enable = false;
