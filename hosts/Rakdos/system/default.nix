@@ -11,4 +11,5 @@
     ./packages.nix
     ../../../shared/system/desktop.nix
   ];
+  networking.hostName = "Rakdos";
 }
