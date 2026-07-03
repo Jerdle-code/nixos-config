@@ -53,15 +53,5 @@
         variant = "";
       };
     };
-    greetd = {
-      enable = true;
-      settings = {
-        default_session = {
-          user = "greeter";
-          # Runs regreet inside a minimal cage compositor instance
-          command = "${lib.getExe pkgs.cage} -s -- ${lib.getExe pkgs.regreet}";
-        };
-      };
-    };
   };
 }
