@@ -1,5 +1,8 @@
 { ... }:
 {
+nixpkgs.config.allowlistedLicenses = with pkgs.lib.licenses; [
+open-webui  #Almost free, with branding issues
+];
 
   # Set your time zone.
   time.timeZone = "Europe/London";
