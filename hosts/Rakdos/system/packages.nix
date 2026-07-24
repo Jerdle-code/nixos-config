@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+ pkgs, ... }:
 {
 
   environment.systemPackages = with pkgs; [
@@ -71,4 +71,5 @@ services.ollama = {
   enable = true;
   package = pkgs.ollama-vulkan;
 };
+services.open-webui.enable = true;
 }
