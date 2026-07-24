@@ -3,7 +3,7 @@
 
   environment.systemPackages = with pkgs; [
     winetricks
-    wineWowPackages.full
+    wineWow64Packages.full
     nix-search-cli
     mesa-demos
     clinfo

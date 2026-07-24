@@ -14,8 +14,8 @@
         ];
       })
       fastfetch
-      superTuxKart
-      superTux
+      supertuxkart
+      supertux
       gzdoom
       openttd
       lm_sensors
