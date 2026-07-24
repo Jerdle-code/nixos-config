@@ -1,4 +1,4 @@
-{ ... }:
+{pkgs, ... }:
 {
 nixpkgs.config.allowlistedLicenses = with pkgs.lib.licenses; [
 open-webui  #Almost free, with branding issues
