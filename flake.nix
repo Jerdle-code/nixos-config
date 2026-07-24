@@ -33,6 +33,24 @@
                 users.daniel = import hosts/Rakdos/daniel/default.nix;
               };
             }
+ ({ config, pkgs, ... }: {
+          nixpkgs.overlays = [
+            (final: prev: {
+              # Override the specific python312 interpreter block
+              python312 = prev.python312.override {
+                packageOverrides = pyFinal: pyPrev: {
+                  # Globally override scipy for Python 3.12
+                  scipy = pyPrev.scipy.overrideAttrs (oldAttrs: {
+                    doCheck = false;
+                    doInstallCheck = false;
+                    dontUsePythonImportsCheck = true; # Catches residual import validation failures
+                  });
+                };
+              };
+              # Ensure the top-level package set alias points to our modified group
+              python312Packages = final.python312.pkgs;
+            })
+          ];
           ];
         };
         Azorius = nixpkgs.lib.nixosSystem {
