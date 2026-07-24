@@ -1,4 +1,4 @@
- pkgs, ... }:
+{ pkgs, ... }:
 {
 
   environment.systemPackages = with pkgs; [
@@ -67,9 +67,9 @@
       extensions = ["ddkjiahejlhfcafbddmgiahcphecmpfh"];
     };
   };
-services.ollama = {
-  enable = true;
-  package = pkgs.ollama-vulkan;
-};
-services.open-webui.enable = true;
+	services.ollama = {
+	  enable = true;
+	  package = pkgs.ollama-vulkan;
+	};
+	services.open-webui.enable = true;
 }
