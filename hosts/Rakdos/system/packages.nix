@@ -67,4 +67,9 @@
       extensions = ["ddkjiahejlhfcafbddmgiahcphecmpfh"];
     };
   };
+services.ollama = {
+  enable = true;
+  package = pkgs.ollama-vulkan;
+  loadModels = [ "gemma4:e4b-q4_K_M"];
+};
 }
