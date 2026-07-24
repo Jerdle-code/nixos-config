@@ -1,9 +1,11 @@
-{pkgs, ... }:
+{lib, pkgs, ... }:
 {
-nixpkgs.config.allowlistedLicenses = with pkgs.lib.licenses; [
-open-webui  #Almost free, with branding issues
-];
-
+  nixpkgs.config.allowUnfreePredicate = pkg:
+    builtins.elem (lib.getName pkg) [
+      # Add additional package names here
+      "open-webui"
+    ];
+}
   # Set your time zone.
   time.timeZone = "Europe/London";
 
