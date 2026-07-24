@@ -5,7 +5,6 @@
       # Add additional package names here
       "open-webui"
     ];
-}
   # Set your time zone.
   time.timeZone = "Europe/London";
 
