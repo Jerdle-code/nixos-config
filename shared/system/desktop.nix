@@ -30,6 +30,7 @@ programs.dms-shell = {
   enableAudioWavelength = true;      # Audio visualizer (cava)
   enableCalendarEvents = true;       # Calendar integration (khal)
 };
+programs.niri.enable = true;
   environment.systemPackages = [pkgs.sbctl];
   networking = {
     networkmanager.enable = true;
