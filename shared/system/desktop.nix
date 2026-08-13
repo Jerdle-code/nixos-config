@@ -31,7 +31,7 @@ programs.dms-shell = {
   enableCalendarEvents = true;       # Calendar integration (khal)
 };
 programs.niri.enable = true;
-  environment.systemPackages = [pkgs.sbctl];
+  environment.systemPackages = [pkgs.sbctl pkgs.xwayland-satellite];
   networking = {
     networkmanager.enable = true;
     wireless.enable = true;
