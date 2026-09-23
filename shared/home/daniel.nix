@@ -20,20 +20,7 @@
   enable = true;
   systemd.enable = true;
   settings = {
-
-  # str/num/bool → single argument
-  screenshot-path = "~/Screenshots/%Y-%m-%d %H-%M-%S.png";
-  layout.gaps = 16;
-  layout.shadow.draw-behind-window = true;
-
-  # _props → named properties: offset x=0 y=5
-  layout.shadow.offset._props = { x = 0; y = 5; };
-
-  # _children → ordered/repeated children
-  layout.preset-column-widths._children = [
-    { proportion = 0.3; }
-    { proportion = 0.45; }
-  ];
+  layout.default-column-width.proportion = 0.4;
   };
   };
 
