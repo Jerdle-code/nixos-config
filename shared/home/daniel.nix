@@ -19,7 +19,7 @@
   wayland.windowManager.niri = {
   enable = true;
   systemd.enable = true;
-  setings = {
+  settings = {
 
   # str/num/bool → single argument
   screenshot-path = "~/Screenshots/%Y-%m-%d %H-%M-%S.png";
