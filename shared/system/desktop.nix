@@ -23,12 +23,6 @@ programs.dms-shell = {
     restartIfChanged = true;   # Auto-restart dms.service when dms-shell changes
   };
 
-  # Core features
-  enableSystemMonitoring = true;     # System monitoring widgets (dgop)
-  enableVPN = true;                  # VPN management widget
-  enableDynamicTheming = true;       # Wallpaper-based theming (matugen)
-  enableAudioWavelength = true;      # Audio visualizer (cava)
-  enableCalendarEvents = true;       # Calendar integration (khal)
 };
 programs.niri.enable = true;
   environment.systemPackages = [pkgs.sbctl pkgs.xwayland-satellite];
