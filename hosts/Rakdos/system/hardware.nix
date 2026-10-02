@@ -65,10 +65,6 @@
       updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
       ryzen-smu.enable = true;
     };
-    ckb-next = {
-      enable = true;
-      package = pkgs.ckb-next;
-    };
   };
   services.hardware.bolt.enable = true;
   boot.extraModulePackages = with config.boot.kernelPackages; [
