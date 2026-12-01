@@ -66,4 +66,6 @@ programs.niri.enable = true;
     };
   };
   services.displayManager.defaultSession = lib.mkForce "niri";
+   virtualisation.virtualbox.host.enable = true;
+   users.extraGroups.vboxusers.members = [ "daniel" ];
 }
