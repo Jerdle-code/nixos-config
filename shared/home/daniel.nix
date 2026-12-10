@@ -16,13 +16,6 @@
         e17gtk-revolved
       ]);
   };
-  wayland.windowManager.niri = {
-  enable = true;
-  systemd.enable = true;
-  settings = {
-  layout.default-column-width.proportion = 0.4;
-  };
-  };
 
   programs = {
       git = {

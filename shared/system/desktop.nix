@@ -14,18 +14,6 @@
       efiSysMountPoint = "/boot";
     };
   };
-
-programs.dms-shell = {
-  enable = true;
-
-  systemd = {
-    enable = true;             # Systemd service for auto-start
-    restartIfChanged = true;   # Auto-restart dms.service when dms-shell changes
-  };
-
-};
-programs.niri.enable = true;
-  environment.systemPackages = [pkgs.sbctl pkgs.xwayland-satellite];
   networking = {
     networkmanager.enable = true;
     wireless.enable = true;
@@ -52,7 +40,7 @@ programs.niri.enable = true;
     pipewire = {
       enable = true;
       alsa.enable = true;
-#      alsa.support32Bit = true; - OpenBLAS hangs
+      alsa.support32Bit = true; - OpenBLAS hangs
       pulse.enable = true;
       jack.enable = true;
     };
@@ -65,7 +53,6 @@ programs.niri.enable = true;
       };
     };
   };
-  services.displayManager.defaultSession = lib.mkForce "niri";
    virtualisation.virtualbox.host.enable = true;
    users.extraGroups.vboxusers.members = [ "daniel" ];
 }
